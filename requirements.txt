@@ -1,0 +1,7 @@
+fastapi>=0.100.0
+uvicorn
+streamlit>=1.30.0
+firebase-admin
+pydantic
+requests
+anyio
